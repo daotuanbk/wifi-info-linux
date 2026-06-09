@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Launcher for the Wi-Fi Info standalone GTK4 application.
+# Resolves to the dist/app.js next to this script regardless of the
+# working directory or symlinks.
+set -euo pipefail
+SCRIPT_DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+exec /usr/bin/gjs -m "$SCRIPT_DIR/../dist/app.js" "$@"

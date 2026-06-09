@@ -1,0 +1,28 @@
+{
+  "name": "wifi-info",
+  "version": "1.0.0",
+  "description": "Standalone GTK4 / Adwaita Wi-Fi info application (also ships as a GNOME Shell extension)",
+  "type": "module",
+  "scripts": {
+    "build":       "tsc && cp metadata.json stylesheet.css dist/ && cp -r icons dist/",
+    "watch":       "tsc --watch",
+    "clean":       "rm -rf dist/",
+    "start":       "npm run build && /usr/bin/gjs -m dist/app.js",
+    "install-app": "bash scripts/install-app.sh",
+    "pack-ext":    "cd dist && zip -r ../wifi-info@daotuanbk.github.com.zip extension.js indicator.js networkMonitor.js settings.js metadata.json stylesheet.css icons/ && echo 'Packed extension zip'",
+    "install-ext": "gnome-extensions install --force wifi-info@daotuanbk.github.com.zip"
+  },
+  "devDependencies": {
+    "@girs/adw-1": "^1.10.0-4.0.4",
+    "@girs/clutter-15": "*",
+    "@girs/gio-2.0": "*",
+    "@girs/gjs": "*",
+    "@girs/glib-2.0": "*",
+    "@girs/gobject-2.0": "*",
+    "@girs/gtk-4.0": "^4.23.0-4.0.4",
+    "@girs/nm-1.0": "*",
+    "@girs/pango-1.0": "^1.57.1-4.0.4",
+    "@girs/st-15": "*",
+    "typescript": "^5.4.0"
+  }
+}

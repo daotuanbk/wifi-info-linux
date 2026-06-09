@@ -1,0 +1,8 @@
+{
+  "name": "Wi-Fi Info",
+  "description": "Displays Wi-Fi SSID, signal strength, IP address, and connection details in the GNOME top bar. Uses NetworkManager D-Bus signals — no polling.",
+  "uuid": "wifi-info@daotuanbk.github.com",
+  "version": 1,
+  "shell-version": ["45", "46", "47"],
+  "url": "https://github.com/daotuanbk/wifi-info-linux"
+}

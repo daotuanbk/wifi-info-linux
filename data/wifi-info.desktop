@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Wi-Fi Info
+GenericName=Wi-Fi Status Monitor
+Comment=Shows Wi-Fi SSID, signal strength, IP address, and connection details
+Exec=wifi-info
+Icon=network-wireless
+Terminal=false
+Type=Application
+Categories=Network;GNOME;GTK;Utility;
+Keywords=wifi;wireless;network;ssid;signal;ip;
+StartupNotify=true
+StartupWMClass=com.github.daotuanbk.wifi-info

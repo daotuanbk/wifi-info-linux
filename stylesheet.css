@@ -1,0 +1,42 @@
+/*
+ * stylesheet.css — Wi-Fi Info extension styles
+ *
+ * GNOME Shell loads this file automatically for the extension's session.
+ * Keep rules minimal; rely on the shell's built-in theme variables wherever
+ * possible so the extension looks correct in both light and dark shell themes.
+ */
+
+/* ── Panel button ─────────────────────────────────────────────────────────── */
+
+.wifi-info-box {
+    spacing: 5px;
+}
+
+.wifi-info-panel-label {
+    font-size: 0.88em;
+    line-height: 1em;
+    /* Wider to accommodate SSID + signal% + rates when all are enabled */
+    max-width: 28em;
+}
+
+/* ── Popup menu ───────────────────────────────────────────────────────────── */
+
+/* SSID heading in the popup — bold, slightly larger */
+.wifi-info-ssid-header {
+    font-weight: bold;
+    font-size: 1.08em;
+}
+
+/* Left column of an info row (e.g. "Signal", "IP Address") */
+.wifi-info-row-name {
+    /* Dim the label so the value stands out */
+    color: alpha(currentColor, 0.6);
+    min-width: 9em;
+}
+
+/* Right column — monospace, right-aligned so all values share the same right edge */
+.wifi-info-row-value {
+    font-family: monospace, monospace;
+    font-size: 0.95em;
+    text-align: right;
+}
